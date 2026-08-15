@@ -1,3 +1,5 @@
+
+
 # PalmReaderAI - Created for GDG Kütahya by Barış Güleç
 
 **PalmReaderAI** is a Flask-based web application designed to generate personalized palm readings from uploaded hand images. This project leverages cutting-edge AI models like Groq (llama-3.2-90b-vision-preview) and Gemini to create meaningful and engaging palm reading results, translated beautifully into Turkish.
@@ -28,5 +30,5 @@
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/yourusername/PalmReaderAI.git
+   git clone https://github.com/barissglc/PalmReaderAI.git
    cd PalmReaderAI
